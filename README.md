@@ -1,3 +1,3 @@
-﻿# my-profile
+# my-profile
 
-เว็บแนะนำตัว สร้างด้วย HTML
+เว็บแนะนำตัวของ Piamrak Plainprasert สร้างด้วย HTML  
